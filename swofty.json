@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "crew8006.low-graphics-auto",
+  "name": "Performance Optimization",
+  "version": "1.1.0",
+  "author": "Crew8006",
+  "description": "Performance Optimization adds a low graphics mode below the game's Medium setting for F1 Manager 2024. Turn it on in Swofty and pick Low or Very Low. Low removes grass, reduces anti-aliasing, weakens shadows and reflections, cuts distant detail, lowers texture detail and reduces tire smoke, sparks and other effects. Very Low cuts these further and uses a post-process anti-aliasing quality of 0. Cars stay detailed up close and get simpler with distance, as do trees, buildings, barriers, crowd and pit crew. Your display resolution, exposure and frame rate limit stay the same. Works with the game's own quality presets, and you can turn it off at any time in Swofty.",
+  "license": "MIT",
+  "kind": [
+    "pak"
+  ],
+  "category": "utility",
+  "compat": {
+    "game": "f1_manager_24",
+    "std": "^1"
+  },
+  "icon": "icon.png",
+  "options": [
+    {
+      "id": "mode",
+      "type": "choice",
+      "label": "Graphics level",
+      "description": "Low reduces anti-aliasing, crowd, effects and distant detail. Very Low cuts them further, draws less scenery and uses a post-process anti-aliasing quality of 0.",
+      "values": [
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "verylow",
+          "label": "Very Low"
+        }
+      ],
+      "default": "low"
+    }
+  ],
+  "paks": [
+    {
+      "set": "LowGraphics_Low_P",
+      "when": {
+        "mode": "low"
+      }
+    },
+    {
+      "set": "LowGraphics_VeryLow_P",
+      "when": {
+        "mode": "verylow"
+      }
+    }
+  ]
+}
